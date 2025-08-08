@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .hidden {
+            display: none;
+        }
+
+        form {
+            max-width: 300px;
+            margin: auto;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
+    <script src="./app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ✅ Add this -->
+    <h2 id="formTitle" style="text-align: center;">Login</h2>
+
+    <form id="authForm">
+        <div id="usernameField" class="hidden">
+            <label>
+                Username:
+                <input type="text" name="username">
+            </label>
+        </div>
+
+        <label>
+            Email:
+            <input type="email" name="email" required>
+        </label>
+
+        <label>
+            Password:
+            <input type="password" name="password" required>
+        </label>
+
+        <br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <p style="text-align: center;">
+        <button id="toggleBtn">Switch to Signup</button>
+    </p>
+
+</body>
+
+</html>

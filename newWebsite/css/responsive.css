@@ -1,0 +1,22 @@
+/* Responsive Design */
+@media (max-width: 992px) {
+  .col {
+    flex: 1 1 calc(50% - 20px);
+    max-width: calc(50% - 20px);
+  }
+}
+
+@media (max-width: 600px) {
+  .col {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .banner h1 {
+    font-size: 2rem;
+  }
+
+  .banner p {
+    font-size: 1rem;
+  }
+}
